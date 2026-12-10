@@ -8,8 +8,8 @@
 
 I build data systems end to end: from messy multi-source data to clean pipelines, warehouses, ML models, dashboards, and multi-agent LLM applications.
 
-> 💼 **Actively looking for:** Data Analyst · AI/ML Engineer · Specialist Programmer roles
-> 🗓️ **Availability:** Full-time (2027 batch) & internships · Immediate joiner for internships
+> 💼 **Actively looking for:** Data Analyst · AI/ML Engineer · Specialist Programmer roles<br>
+> 🗓️ **Availability:** Full-time (2027 batch) & internships · Immediate joiner for internships<br>
 > 📍 **Location:** Pune, Maharashtra · Open to relocation & remote
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/amogh-pawar)
@@ -106,7 +106,7 @@ An artificial neural network classifies parking slots as vacant or occupied from
 
 | Area | Tools |
 |---|---|
-| **Languages** | Python · SQL · C++ . Java|
+| **Languages** | Python · SQL · C++ · Java|
 | **Data & ML** | pandas · NumPy · scikit-learn · TensorFlow · Matplotlib · Seaborn · Plotly |
 | **LLM / AI** | LangGraph · Groq · RAG (FAISS, ChromaDB) · LangSmith · Prompt Engineering |
 | **Backend & Databases** | Flask · FastAPI · MySQL · PostgreSQL · SQLite · Supabase |
