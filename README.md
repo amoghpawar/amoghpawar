@@ -28,7 +28,7 @@ I build data systems end to end: from messy multi-source data to clean pipelines
 
 ## 🚀 Featured Projects
 
-### ⚡ [DYNAMO: Dynamic Network of Agents for Multi-Task Orchestration](https://github.com/abhi-bhavsar/Dynamic-Network-of-Agent-for-Multi-Task-Orchestration-DYNAMO-)
+### ⚡ [DYNAMO: Dynamic Network of Agents for Multi-Task Orchestration](https://github.com/amoghpawar/dynamo-multi-agent-orchestration)
 **IEEE conference paper · 3-member research team**
 
 A multi-agent LLM framework that decides at runtime *which* agents a query needs, instead of running every agent on every query.
@@ -36,9 +36,9 @@ A multi-agent LLM framework that decides at runtime *which* agents a query needs
 - 📉 **33.2% fewer tokens** on simple queries (p = 0.0001) compared with a static 5-agent baseline
 - 🧠 **Up to 8.3× context compression** by giving each agent only the context relevant to its domain
 - 📊 Evaluated on a **99-query financial research benchmark** with Wilcoxon and Kruskal-Wallis statistical tests
-- 👤 **My role:** prompt engineering for agents (Groq / OpenAI), testing routing and async workflows, debugging with LangSmith, PostgreSQL logging of query results
+- - 👤 **My role:** agent prompt engineering (Groq / OpenAI), routing & async workflow testing, LangSmith debugging & monitoring, PostgreSQL logging, research, benchmarking, and documentation
 
-`LangGraph` `FastAPI` `Pydantic` `Groq` `PostgreSQL` `React`
+`LangGraph` `FastAPI` `Pydantic` `Groq` `PostgreSQL` `LangSmith` `React`
 
 ---
 
