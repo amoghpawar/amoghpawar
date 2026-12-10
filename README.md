@@ -134,7 +134,7 @@ A smart parking solution that classifies parking spaces as vacant or occupied us
 <summary><strong>Other Projects – Machine Learning Foundations</strong></summary>
 
 - **[Insurance Charges Prediction](https://github.com/amoghpawar/Insurance-Charges-Prediction):** Linear Regression model with one-hot encoding using the medical cost dataset.
-- **[Movie Rating Prediction](https://github.com/amoghpawar/Movie-Rating-Prediction):** Regression-based analysis using the IMDb India dataset, with genre, director, and actor features. Completed as an internship task at MyDailyWork.
+- **[Movie Rating Prediction](https://github.com/amoghpawar/Movie-Rating-Prediction):** Regression-based analysis using the IMDb India dataset, with genre, director, and actor features.
 
 </details>
 
